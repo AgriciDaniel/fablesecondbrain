@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.2.1] - 2026-07-09
+
+- Public release hardening after a full 8-dimension audit.
+- Redacted leak links in ledgers and wiki/site notes while keeping source labels and dates.
+- Aligned package and Claude plugin metadata to MIT and public release wording.
+- Refreshed README, support, security, publishing, and Pages docs for the live public site.
+- Current counts: 109 wiki pages, 96 sources, 187 claim-ledger rows, live GitHub Pages site at https://agricidaniel.github.io/fablesecondbrain/.
+
 ## 1.2.0 - 2026-07-07
 
 - Design synthesis: System Prompt Design Logic captures the prompt's seven

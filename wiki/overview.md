@@ -1,12 +1,12 @@
 ---
-type: overview
+type: meta
 title: "overview"
 status: evergreen
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-09
 tags:
   - fable5/best-practices
-  - note/overview
+  - note/meta
 domain: best-practices
 confidence: evidence-based
 related:

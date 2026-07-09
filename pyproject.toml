@@ -4,11 +4,11 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "fable-5-brain"
-version = "1.2.0"
-description = "Private source-cited Obsidian brain and script layer for Fable 5, Mythos, Claude Code, and agent operations."
+version = "1.2.1"
+description = "Public source-cited Obsidian brain and script layer for Fable 5, Mythos, Claude Code, and agent operations."
 readme = "README.md"
 requires-python = ">=3.11"
-license = {text = "All rights reserved"}
+license = {text = "MIT"}
 authors = [{name = "Daniel Agrici"}]
 dependencies = []
 

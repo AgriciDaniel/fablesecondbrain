@@ -26,8 +26,8 @@ This folder is the Obsidian brain.
 Start here:
 
 1. [[index]]
-3. [[overview]]
-4. [[CONVENTIONS]]
+2. [[overview]]
+3. [[CONVENTIONS]]
 
 Every substantive domain claim needs a dated source URL, a line reference into
 an immutable local source, or a claim-ledger row. Keep raw prompt material out

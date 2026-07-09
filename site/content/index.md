@@ -1,6 +1,6 @@
 ---
 type: meta
-title: "index"
+title: "Fable Brain"
 status: evergreen
 created: 2026-07-07
 updated: 2026-07-09

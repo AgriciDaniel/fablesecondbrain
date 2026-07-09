@@ -3,9 +3,9 @@ type: meta
 title: "Accounts Hub"
 status: evergreen
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-09
 tags:
-  - fable5/model
+  - fable5/best-practices
   - note/meta
 domain: best-practices
 confidence: evidence-based

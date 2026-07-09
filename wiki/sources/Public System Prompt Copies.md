@@ -23,7 +23,7 @@ related:
   - "[[research-pack-2026-07-07|Research Pack 2026-07-07]]"
 source_urls:
   - "https://platform.claude.com/docs/en/release-notes/system-prompts (retrieved 2026-07-07)"
-  - "https://github.com/Piebald-AI/claude-code-system-prompts (retrieved 2026-07-07)"
+  - "link omitted for public release (retrieved 2026-07-07)"
   - "AlphaSignal analysis, link omitted for public release (retrieved 2026-07-07)"
   - "Horia Stan analysis, link omitted for public release (retrieved 2026-07-07)"
   - "Community mirror, gist, and repository-search links omitted for public release (retrieved 2026-07-07)"
@@ -79,7 +79,7 @@ System Prompt Export 2026-07 capture: 3,826 lines, captured 2026-07-07, after th
 
 ## Claude Code side
 
-https://github.com/Piebald-AI/claude-code-system-prompts (retrieved 2026-07-07) mechanically extracts Claude Code's prompt fragments per release, currently v2.1.202 (2026-07-06) with 515+ prompt strings, including a Fable 5 model identity fragment. This is the best public source for the harness prompt this vault's corpus does not include; see [[Export Omits Claude Code Harness]]. Mechanical extraction from the shipped binary makes it more trustworthy than hand captures. PRACTITIONER, leaning strong.
+link omitted for public release (retrieved 2026-07-07) mechanically extracts Claude Code's prompt fragments per release, currently v2.1.202 (2026-07-06) with 515+ prompt strings, including a Fable 5 model identity fragment. This is the best public source for the harness prompt this vault's corpus does not include; see [[Export Omits Claude Code Harness]]. Mechanical extraction from the shipped binary makes it more trustworthy than hand captures. PRACTITIONER, leaning strong.
 
 ## Analyses
 

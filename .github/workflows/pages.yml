@@ -1,10 +1,9 @@
 name: Deploy site to GitHub Pages
 
 # Builds the Quartz site in site/ (which reads the wiki via the site/content
-# symlink) and publishes it to GitHub Pages. Trigger is manual for now so Pages
-# visibility can be confirmed before the first publish. Switch to push-on-main
-# after the first successful, confirmed deploy. Serving Pages from a private
-# repository requires a paid GitHub plan.
+# symlink) and publishes it to GitHub Pages. The site is live, and deploys are
+# triggered manually so Pages visibility can be confirmed before each publish.
+# Serving Pages from a private repository requires a paid GitHub plan.
 
 on:
   workflow_dispatch:

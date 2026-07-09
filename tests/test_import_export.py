@@ -74,7 +74,7 @@ def main() -> int:
         assert "| claude_behavior |" in report, report
         assert "- official: 1" in report and "- practitioner: 1" in report, report
         assert "2026-08-01 (a)" in report, report
-        assert "—" not in report and "–" not in report
+        assert "\u2014" not in report and "\u2013" not in report
 
         # matrix with missing ledger fails loudly
         run(["scripts/render_capability_matrix.py", "--file", str(FIXTURE), "--ledger", str(tmp / "no.json")], expect_fail=True)

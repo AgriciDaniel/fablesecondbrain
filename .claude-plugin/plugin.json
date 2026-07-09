@@ -1,14 +1,14 @@
 {
   "name": "fable-5-brain",
-  "version": "1.2.0",
-  "description": "Private source-cited Obsidian brain for Claude Fable 5, Claude Mythos 5, Project Glasswing, Claude Code, and agent operations.",
+  "version": "1.2.1",
+  "description": "Public source-cited Obsidian brain for Claude Fable 5, Claude Mythos 5, Project Glasswing, Claude Code, and agent operations.",
   "author": {
-    "name": "Daniel Agrici",
+    "name": "AgriciDaniel",
     "url": "https://github.com/AgriciDaniel"
   },
   "homepage": "https://github.com/AgriciDaniel/fablesecondbrain",
   "repository": "https://github.com/AgriciDaniel/fablesecondbrain",
-  "license": "All rights reserved",
+  "license": "MIT",
   "keywords": [
     "fable-5-brain",
     "obsidian",

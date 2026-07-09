@@ -5,7 +5,7 @@ title: "Fable 5 Brain"
 domain: "Claude Fable 5 model and Claude Code harness ai operations and source-cited best practices"
 buyer: "AI power users and teams who operate Claude Fable 5 inside Claude Code and need current, cited operating guidance"
 owner: "Daniel Agrici"
-repo_url: "https://github.com/AgriciDaniel/fable-5-brain"
+repo_url: "https://github.com/AgriciDaniel/fablesecondbrain"
 license_name: "MIT for code, CC BY 4.0 for content"
 research_refresh_cadence: "14 days"
 workflows:

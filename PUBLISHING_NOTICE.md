@@ -37,9 +37,10 @@ marketing pages:
 
 GitHub Pages publishes the Quartz build of the sanitized `wiki/`, rendered via
 `site/`. The full wiki is published subject to the same review checklist and
-the `ignorePatterns` exclusions. GitHub Pages visibility is controlled
-separately from repository visibility. Confirm the Pages visibility before
-deploying.
+the `ignorePatterns` exclusions. The site excludes `.obsidian`, `hot.md`, and
+`log.md`; the accounts section contains only public-safe tier information.
+GitHub Pages visibility is controlled separately from repository visibility.
+Confirm the Pages visibility before deploying.
 
 ## Review Checklist
 
@@ -50,6 +51,7 @@ Before publishing or pushing a release:
 3. Run a secret scan across tracked and untracked files.
 4. Confirm `.raw/` is not included in any public artifact.
 5. Confirm the Pages source is the Quartz build of `site/`, built from the
-   mirrored `site/content/` directory, and that `ignorePatterns` still excludes accounts,
-   `.obsidian`, `hot.md`, and `log.md`.
+   mirrored `site/content/` directory, and that `ignorePatterns` still excludes
+   `.obsidian`, `hot.md`, and `log.md`. The accounts section must contain only
+   public-safe tier information.
 6. Confirm repository visibility and Pages visibility separately.

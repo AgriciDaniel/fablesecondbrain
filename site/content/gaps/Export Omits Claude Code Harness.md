@@ -3,7 +3,7 @@ type: gap
 title: "Export Omits Claude Code Harness"
 status: developing
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-09
 tags:
   - fable5/harness/claude-code
   - note/gap
@@ -77,7 +77,7 @@ The System Prompt Export 2026-07 contains no Claude Code system prompt, tool sch
 
 ## Partial fill available (found 2026-07-07)
 
-- The Claude Code prompt fragments are publicly extracted per release at https://github.com/Piebald-AI/claude-code-system-prompts (v2.1.202, 2026-07-06, 515+ prompt strings including a Fable 5 model identity fragment). Ingesting a pinned release into .raw/ via the [[Corpus Ingestion Flow]] would close most of this gap; until then the gap stands. PRACTITIONER
+- The Claude Code prompt fragments are publicly extracted per release at link omitted for public release (v2.1.202, 2026-07-06, 515+ prompt strings including a Fable 5 model identity fragment). Ingesting a pinned release into .raw/ via the [[Corpus Ingestion Flow]] would close most of this gap; until then the gap stands. PRACTITIONER
 
 ## Related
 

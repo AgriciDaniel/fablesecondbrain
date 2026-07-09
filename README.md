@@ -10,6 +10,8 @@ Project Glasswing, Claude Code, and current agent-operations practice.
 This is a public research repository. It is not affiliated with, endorsed by, or
 sponsored by Anthropic, and its content is derived from public sources.
 
+Browsable vault site: [https://agricidaniel.github.io/fablesecondbrain/](https://agricidaniel.github.io/fablesecondbrain/).
+
 > Public research repository. Not affiliated with, endorsed by, or sponsored by
 > Anthropic. Content is derived from public sources. Raw operator captures,
 > private notes, API credentials, and account-specific exports are omitted from
@@ -90,16 +92,25 @@ See `PUBLISHING_NOTICE.md` for the rights and provenance policy.
 
 ```text
 .
-├── SKILL.md                 # agent entrypoint and operating procedure
-├── CODEX.md                 # vault runtime instructions
-├── wiki/                    # Obsidian brain, notes, hubs, hot cache
-├── references/              # source ledger, claim ledger, canon, adapters
-├── scripts/                 # audit, package, scaffold, visual/report tools
-├── tests/                   # import/export and pipeline checks
-├── examples/sample-vault/   # deterministic demo vault
-├── assets/                  # template brain assets and SVGs
-├── site/                    # sanitized static landing page
-└── .raw/                    # public stub; raw captures omitted
+|-- .github/                 # manual GitHub Pages workflow
+|-- .claude-plugin/          # Claude Code plugin and marketplace metadata
+|-- SKILL.md                 # agent entrypoint and operating procedure
+|-- CODEX.md                 # vault runtime instructions
+|-- wiki/                    # Obsidian brain, notes, hubs, hot cache
+|-- references/              # source ledger, claim ledger, canon, adapters
+|-- docs/                    # operator docs and product boundaries
+|-- agents/                  # agent templates and handoff material
+|-- specs/                   # Brainstein project spec
+|-- fable_5_brain/           # Python package and CLI
+|-- scripts/                 # audit, package, scaffold, visual/report tools
+|-- tests/                   # import/export and pipeline checks
+|-- examples/sample-vault/   # deterministic demo vault
+|-- assets/                  # template brain assets and SVGs
+|-- images/                  # repository cover and graph images
+|-- site/                    # sanitized Quartz site and content mirror
+|-- install.sh               # local install helper
+|-- uninstall.sh             # local uninstall helper
+`-- .raw/                    # public stub; raw captures omitted
 ```
 
 Folder guides:
@@ -182,13 +193,19 @@ python scripts/package_release.py --version 1.0.0 --release-type market-ready
 
 ## GitHub Pages
 
-The `site/` folder contains a sanitized landing page. It intentionally excludes
-raw captures, account-specific data, and full prompt material.
+The browsable vault site is live and public at
+[https://agricidaniel.github.io/fablesecondbrain/](https://agricidaniel.github.io/fablesecondbrain/).
+It is built from `site/` and deployed by the manual workflow at
+`.github/workflows/pages.yml`.
+
+The site excludes `.obsidian`, `hot.md`, and `log.md`; the accounts section
+contains only public-safe tier information. It must never expose raw captures,
+full prompt material, ledgers, credentials, tokens, or local machine paths.
 
 GitHub's own docs warn that Pages visibility is separate from repository
-visibility and can make a site public even when the repository is private. For
-that reason, this repo includes a manual Pages workflow only. Confirm the
-desired Pages visibility in repository settings before running it.
+visibility and can make a site public even when the repository is private.
+Confirm the desired Pages visibility in repository settings before running the
+manual workflow.
 
 ## License
 
@@ -200,7 +217,12 @@ Third-party source material, product names, documentation excerpts, and cited
 public artifacts remain the property of their respective owners and are not
 relicensed by this repository.
 
-## Support
+## Community and Support
 
 Questions, updates, and operator support for this brain live in the AI Marketing
-Hub Pro community: https://www.skool.com/ai-marketing-hub-pro
+Hub Pro community: https://www.skool.com/ai-marketing-hub-pro. Community
+membership is required.
+
+Use GitHub Issues for bugs and repository questions. See `SUPPORT.md` for
+support details, `SECURITY.md` for sensitive reports, and `CONTRIBUTING.md` for
+contribution workflow.

@@ -3,7 +3,7 @@ type: meta
 title: "CONVENTIONS"
 status: evergreen
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-07-09
 tags:
   - fable5/best-practices
   - note/meta
@@ -61,6 +61,13 @@ Answer-first opening line, then: `## What it is`, `## How it works`, `## Best pr
 ## Naming and links
 
 Filenames Title Case and unique vault-wide; folders lowercase; wikilinks are path-less, like `[[Start Here]]`, except hubs, which may be linked with a full path like `[[meta/CONVENTIONS|CONVENTIONS]]` when a cross-folder link is ambiguous. Tags lowercase hierarchical per [[Tag Taxonomy]]. No em dashes anywhere.
+
+### Sanctioned exceptions
+
+- Hub files are named `_index.md` in every folder and share that basename by design; the uniqueness rule applies to note titles, not hub scaffolding.
+- Entity notes named after domains keep the literal lowercase domain name, such as `docs.claude.com.md`; `claude.ai Platform.md` keeps its product spelling.
+- Generated artifacts keep tool-generated names, such as `dashboard.md`, `lint-report-YYYY-MM-DD.md`, and `research-pack-YYYY-MM-DD.md`.
+- Frontmatter: hub (`_index.md`), root, and meta pages use a lighter schema without `source_urls` and `sources`; content notes must carry `source_urls`, and the `sources` key is optional when `source_urls` is present and the body has a dated Sources section.
 
 ## Maintenance law
 

@@ -140,7 +140,7 @@ Every entry below was fetched and verified on the retrieved date; claims derived
 ## System prompt corroboration sources (added 2026-07-07, wave 3)
 
 - [Anthropic release notes: system prompts (official Fable 5 claude.ai prompt)](https://platform.claude.com/docs/en/release-notes/system-prompts) (retrieved 2026-07-07, published 2026-06-09) [official] [evidence-based]
-- [Piebald-AI claude-code-system-prompts (mechanical extraction)](https://github.com/Piebald-AI/claude-code-system-prompts) (retrieved 2026-07-07, published 2026-07-06) [practitioner] [practitioner]
+- Piebald-AI claude-code-system-prompts (mechanical extraction), link omitted for public release (retrieved 2026-07-07, published 2026-07-06) [practitioner] [practitioner]
 - Community Claude Fable 5 capture lineage, link omitted for public release (retrieved 2026-07-07, published 2026-06-10) [practitioner] [practitioner]
 - Community Claude Fable 5 mirror, link omitted for public release (retrieved 2026-07-07, published 2026-06-09) [practitioner] [practitioner]
 - Community fable5-system-prompt behavioral verification, link omitted for public release (retrieved 2026-07-07, published 2026-06-15) [practitioner] [practitioner]
@@ -153,6 +153,6 @@ Every entry below was fetched and verified on the retrieved date; claims derived
 - GitHub repository search: Claude Mythos leak, URL omitted for public release (retrieved 2026-07-07) [primary] [practitioner]
 - Mislabeled Mythos system prompt community copy, link omitted for public release (retrieved 2026-07-07, published 2026-06-11) [practitioner] [practitioner]
 - Community Claude Fable 5 system-prompt archive, link omitted for public release (retrieved 2026-07-07) [practitioner] [practitioner]
-- [HalalifyMusic/fable-mode](https://github.com/HalalifyMusic/fable-mode) (retrieved 2026-07-07) [practitioner] [practitioner]
-- [kyegomez/OpenMythos](https://github.com/kyegomez/OpenMythos) (retrieved 2026-07-07) [practitioner] [practitioner]
-- [alexey-max-fedorov/claude-mythos-preview](https://github.com/alexey-max-fedorov/claude-mythos-preview) (retrieved 2026-07-07) [practitioner] [practitioner]
+- HalalifyMusic/fable-mode, link omitted for public release (retrieved 2026-07-07) [practitioner] [practitioner]
+- kyegomez/OpenMythos, link omitted for public release (retrieved 2026-07-07) [practitioner] [practitioner]
+- alexey-max-fedorov/claude-mythos-preview, link omitted for public release (retrieved 2026-07-07) [practitioner] [practitioner]

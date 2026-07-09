@@ -1,23 +1,23 @@
 {
   "name": "agricidaniel-fable-5-brain",
   "owner": {
-    "name": "Daniel Agrici"
+    "name": "AgriciDaniel"
   },
   "metadata": {
-    "description": "Private Fable 5 Brain template and skill layer",
-    "version": "1.2.0"
+    "description": "Public Fable 5 Brain template and skill layer",
+    "version": "1.2.1"
   },
   "plugins": [
     {
       "name": "fable-5-brain",
       "source": "./",
-      "description": "Private source-cited Obsidian brain for Claude Fable 5, Claude Mythos 5, Project Glasswing, Claude Code, and agent operations.",
-      "version": "1.2.0",
+      "description": "Public source-cited Obsidian brain for Claude Fable 5, Claude Mythos 5, Project Glasswing, Claude Code, and agent operations.",
+      "version": "1.2.1",
       "author": {
-        "name": "Daniel Agrici"
+        "name": "AgriciDaniel"
       },
       "repository": "https://github.com/AgriciDaniel/fablesecondbrain",
-      "license": "All rights reserved",
+      "license": "MIT",
       "category": "fable-5",
       "tags": [
         "obsidian",
